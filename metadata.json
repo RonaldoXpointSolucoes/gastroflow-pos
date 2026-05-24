@@ -1,0 +1,6 @@
+{
+  "name": "GastroFlow POS",
+  "description": "SaaS de PDV moderno para restaurantes com sincronização em tempo real, mapas de mesas e gerenciador de comandas.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
